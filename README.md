@@ -25,7 +25,7 @@ A production-ready NLP system that classifies **English** and **Indonesian** res
 ```bash
 # 1) Get the code
 # Option A: Clone from GitHub (recommended)
-git clone https://github.com/swanframe/multilingual-restaurant-sentiment.git
+git clone https://github.com/arahmanwahid/multilingual-restaurant-sentiment.git
 cd multilingual-restaurant-sentiment
 
 # Option B: If you have the project folder locally, cd into it:
@@ -80,7 +80,7 @@ no code changes.
 3. In the first cell:
 
    ```bash
-   !git clone https://github.com/swanframe/multilingual-restaurant-sentiment.git
+   !git clone https://github.com/arahmanwahid/multilingual-restaurant-sentiment.git
    %cd multilingual-restaurant-sentiment
 
    !pip install -r requirements.txt
@@ -586,4 +586,4 @@ This ensures the project root is on `sys.path` so `src` imports resolve correctl
 Maintainer: **Rahman**
 
 * Email: **[arahmanwahid@outlook.com](mailto:arahmanwahid@outlook.com)**
-* GitHub: **@swanframe**
+* GitHub: **@arahmanwahid**
